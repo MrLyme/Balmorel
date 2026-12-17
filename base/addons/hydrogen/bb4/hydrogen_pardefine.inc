@@ -44,15 +44,21 @@ $if not EXIST '../data/HYDROGEN_XH2KFX.inc' $INCLUDE '../../base/data/HYDROGEN_X
 
 $if     EXIST '../data/HYDROGEN_XH2INVCOST.inc' $INCLUDE         '../data/HYDROGEN_XH2INVCOST.inc';
 $if not EXIST '../data/HYDROGEN_XH2INVCOST.inc' $INCLUDE '../../base/data/HYDROGEN_XH2INVCOST.inc';
+*------------- Any XH2INVCOST additions for other addon to be placed here (e.g. offshore hubs from OFFSHOREGRID): ----------------
+$include "../../base/addons/_hooks/xh2invcostadditions.inc"
 
 $if     EXIST '../data/HYDROGEN_XH2INVCOST_NGTOH2.inc' $INCLUDE         '../data/HYDROGEN_XH2INVCOST_NGTOH2.inc';
 $if not EXIST '../data/HYDROGEN_XH2INVCOST_NGTOH2.inc' $INCLUDE '../../base/data/HYDROGEN_XH2INVCOST_NGTOH2.inc';
 
 $if     EXIST '../data/HYDROGEN_XH2COST.inc' $INCLUDE         '../data/HYDROGEN_XH2COST.inc';
 $if not EXIST '../data/HYDROGEN_XH2COST.inc' $INCLUDE '../../base/data/HYDROGEN_XH2COST.inc';
+*------------- Any XH2COST additions for other addon to be placed here (e.g. offshore hubs from OFFSHOREGRID): ----------------
+$include "../../base/addons/_hooks/xh2costadditions.inc"
 
 $if     EXIST '../data/HYDROGEN_XH2LOSS.inc' $INCLUDE         '../data/HYDROGEN_XH2LOSS.inc';
 $if not EXIST '../data/HYDROGEN_XH2LOSS.inc' $INCLUDE '../../base/data/HYDROGEN_XH2LOSS.inc';
+*------------- Any XH2LOSS additions for other addon to be placed here (e.g. offshore hubs from OFFSHOREGRID): ----------------
+$include "../../base/addons/_hooks/xh2lossadditions.inc"
 
 $if     EXIST '../data/HYDROGEN_XH2KRATE.inc' $INCLUDE         '../data/HYDROGEN_XH2KRATE.inc';
 $if not EXIST '../data/HYDROGEN_XH2KRATE.inc' $INCLUDE '../../base/data/HYDROGEN_XH2KRATE.inc';

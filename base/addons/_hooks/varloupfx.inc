@@ -2,6 +2,7 @@
 
 $ifi %dflexquant%==yes          $include "../../base/addons/demandflexquant/dflexquant_varloupfx.inc";
 $ifi %OPTIFLOW%==yes            $include "../../base/addons/optiflow/bb4/optiflow_varloupfx.inc";
+$ifi %OFFSHOREGRID%==yes $ifi %BB4%==yes  $include "../../base/addons/offshoregrid/bb4/offshoregrid_varloupfx.inc";
 
 
 $ontext
